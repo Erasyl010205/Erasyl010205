@@ -1,31 +1,45 @@
 <p align="center">
-  <img src="./assets/banner.gif" width="100%" alt="ERASYL — code. create. repeat. Жұлдыздар мен баяу қозғалатын ғарыш сәулесі." />
+  <a href="https://github.com/Erasyl010205">
+    <img src="https://raw.githubusercontent.com/Erasyl010205/Erasyl010205/main/assets/neon/hero.gif" width="1200" alt="ERASYL — жаңбырлы неон қаланың анимациясы. Build. Learn. Repeat." />
+  </a>
 </p>
 
-<h2 align="center">Сәлем! Мен — Erasyl 👋</h2>
+<h3 align="center">Идеяны кодқа айналдыру.</h3>
 
-<p align="center">Осы жерде жобаларыммен бөлісемін.</p>
+<p align="center">Сәлем, мен — Erasyl. Менің GitHub кеңістігіме қош келдің.</p>
 
 <p align="center">
-  <a href="https://github.com/Erasyl010205?tab=repositories">Жобаларым</a>
-  &nbsp; · &nbsp;
+  <a href="https://github.com/Erasyl010205?tab=repositories">Репозиторийлер</a>
+  &nbsp; / &nbsp;
   <a href="https://github.com/Erasyl010205/Qadam-projeckt">Qadam Code</a>
 </p>
 
----
+<br />
 
-### Қазір жасап жүрген жобам
+<p align="center">
+  <img src="./assets/neon/html.svg" width="150" alt="HTML" />
+  <img src="./assets/neon/css.svg" width="150" alt="CSS" />
+  <img src="./assets/neon/javascript.svg" width="150" alt="JavaScript" />
+  <img src="./assets/neon/node.svg" width="150" alt="Node.js" />
+</p>
 
-<a href="https://github.com/Erasyl010205/Qadam-projeckt">
-  <img src="./assets/qadam-card.svg" width="100%" alt="Qadam Code — қазақ тіліндегі Java және Python оқу платформасы. Репозиторийді ашу." />
-</a>
+<br />
 
-Java мен Python сабақтары, жаттығулар және онлайн пинг-понг — бір платформада.
+### `~/projects/qadam-code`
 
-**Жобадағы технологиялар**
+**[Qadam Code](https://github.com/Erasyl010205/Qadam-projeckt)** — Java мен Python үйренуге арналған қазақша платформа.
 
-<img src="./assets/stack.svg" width="620" alt="HTML, CSS, JavaScript, Node.js" />
+Сабақтар, жаттығулар және онлайн пинг-понг.
 
----
+```js
+const workspace = {
+  project: "Qadam Code",
+  tools: ["HTML", "CSS", "JavaScript", "Node.js"],
+};
+```
 
-<p align="center"><sub>Үйрену. Жасау. Бөлісу.</sub></p>
+<br />
+
+<p align="center">
+  <img src="./assets/neon/signature.svg" width="960" alt="Үйрен. Жаса. Қайтала." />
+</p>
