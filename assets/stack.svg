@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="62" viewBox="0 0 620 62">
+  <g font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600">
+    <rect x="1" y="1" width="133" height="56" rx="12" fill="#161B28" stroke="#30394D"/>
+    <path d="m20 16 3 26 10 3 10-3 3-26Z" fill="#F27D52"/>
+    <path d="M27 24h12l-1 5H29l1 6 4 1 4-1" fill="none" stroke="#171D2B" stroke-width="2.5"/>
+    <text x="58" y="36" fill="#E9EEF8">HTML</text>
+    <rect x="146" y="1" width="122" height="56" rx="12" fill="#161B28" stroke="#30394D"/>
+    <path d="m165 16 3 26 10 3 10-3 3-26Z" fill="#71B7F7"/>
+    <path d="M172 24h12l-1 6h-9m1 5 4 1 4-1" fill="none" stroke="#171D2B" stroke-width="2.5"/>
+    <text x="203" y="36" fill="#E9EEF8">CSS</text>
+    <rect x="280" y="1" width="180" height="56" rx="12" fill="#161B28" stroke="#30394D"/>
+    <rect x="298" y="16" width="28" height="28" rx="5" fill="#EFD56D"/>
+    <text x="302" y="36" fill="#171D2B" font-size="15" font-weight="800">JS</text>
+    <text x="338" y="36" fill="#E9EEF8">JavaScript</text>
+    <rect x="472" y="1" width="147" height="56" rx="12" fill="#161B28" stroke="#30394D"/>
+    <path d="m502 15 13 7v15l-13 7-13-7V22Z" fill="none" stroke="#8BD79E" stroke-width="2.2"/>
+    <text x="494" y="36" fill="#8BD79E" font-size="16">N</text>
+    <text x="527" y="36" fill="#E9EEF8">Node.js</text>
+  </g>
+</svg>

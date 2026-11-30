@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="224" viewBox="0 0 960 224" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="960" y2="224" gradientUnits="userSpaceOnUse"><stop stop-color="#111A32"/><stop offset="1" stop-color="#0B1020"/></linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="960" y2="224" gradientUnits="userSpaceOnUse"><stop stop-color="#67E8D0" stop-opacity=".55"/><stop offset=".5" stop-color="#8295D6" stop-opacity=".18"/><stop offset="1" stop-color="#B5A0FF" stop-opacity=".4"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="958" height="222" rx="20" fill="url(#bg)" stroke="url(#edge)" stroke-width="2"/>
+  <path d="M684 1v222M744 1v222M804 1v222M864 1v222M924 1v222M684 44h275M684 104h275M684 164h275" stroke="#7184B9" stroke-opacity=".08"/>
+  <rect x="40" y="36" width="51" height="51" rx="14" fill="#67E8D0" fill-opacity=".10"/>
+  <path d="m58 53-8 8 8 8m16-16 8 8-8 8m-7-18-4 20" stroke="#80F2D7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="109" y="69" fill="#8BEBD6" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600" letter-spacing="2">QADAM CODE</text>
+  <text x="40" y="136" fill="#F2F5FF" font-family="Segoe UI,Arial,sans-serif" font-size="34" font-weight="650">Кодқа алғашқы қадам.</text>
+  <text x="40" y="180" fill="#ABB8D5" font-family="Segoe UI,Arial,sans-serif" font-size="22">Java мен Python — қазақ тілінде.</text>
+  <g transform="translate(728 49)">
+    <rect width="180" height="128" rx="14" fill="#0A1021" stroke="#7184B9" stroke-opacity=".28"/>
+    <path d="M20 27h20M49 27h33M20 51h55M84 51h39M34 75h66M34 99h36" stroke="#64DCC7" stroke-opacity=".75" stroke-width="7" stroke-linecap="round"/>
+    <path d="M91 27h39M20 75h4M109 75h29M79 99h32" stroke="#A99DF3" stroke-opacity=".75" stroke-width="7" stroke-linecap="round"/>
+  </g>
+</svg>
