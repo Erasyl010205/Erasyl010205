@@ -4,10 +4,6 @@
   </a>
 </p>
 
-<h3 align="center">Идеяны кодқа айналдыру.</h3>
-
-<p align="center">Сәлем, мен — Erasyl. Менің GitHub кеңістігіме қош келдің.</p>
-
 <p align="center">
   <a href="https://github.com/Erasyl010205?tab=repositories">Репозиторийлер</a>
   &nbsp; / &nbsp;
